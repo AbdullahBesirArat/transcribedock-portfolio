@@ -1,0 +1,8 @@
+{
+  "case_id": "punctuation-tr",
+  "task": "ai_notes",
+  "attempt": 1,
+  "raw_output": "{\"title\":\"İSTANBUL-03 Etiketi ve Ölçüm Verisi\",\"sum\": [{\"s\":\"s0\",\"q\":null,\"t\":null}], \"key\": [{\"s\":\"s1\",\"q\":null,\"t\":null},{\"s\":\"s2\",\"q\":null,\"t\":null}], \"dec\": [{\"s\":\"s0\",\"q\":null,\"t\":null,\"by\":null}], \"act\": [{\"s\":\"s0\",\"q\":null,\"t\":null,\"who\":null,\"due\":null},{\"s\":\"s1\",\"q\":null,\"t\":null,\"who\":null,\"due\":null},{\"s\":\"s2\",\"q\":null,\"t\":null,\"who\":null,\"due\":null}], \"tags\": [\"etiket\", \"ölçüm\"]}",
+  "failure": null,
+  "capture_path": ".tmp/ai-diagnostics/run-AZ4xws/1.json"
+}

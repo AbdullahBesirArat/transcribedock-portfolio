@@ -1,0 +1,687 @@
+{
+  "version": 1,
+  "window_size": 100,
+  "cases": [
+    {
+      "id": "tr-notes-short",
+      "scope": "provider",
+      "language": "tr",
+      "source_revision": "1",
+      "notes_options": {
+        "language": "tr",
+        "depth": "short"
+      },
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000201",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4200,
+          "text": "Merhaba, bugünkü toplantıda yeni mobil uygulamanın yayın tarihini konuşacağız.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000202",
+          "index": 1,
+          "start_ms": 4300,
+          "end_ms": 8200,
+          "text": "Test ekibi ödeme ekranında üç kritik hata buldu.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000203",
+          "index": 2,
+          "start_ms": 8300,
+          "end_ms": 12400,
+          "text": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000204",
+          "index": 3,
+          "start_ms": 12500,
+          "end_ms": 16600,
+          "text": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000205",
+          "index": 4,
+          "start_ms": 16700,
+          "end_ms": 20900,
+          "text": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000206",
+          "index": 5,
+          "start_ms": 21000,
+          "end_ms": 24800,
+          "text": "Bütçe için ek ödenek talep etmeyeceğiz.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000207",
+          "index": 6,
+          "start_ms": 24900,
+          "end_ms": 29000,
+          "text": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000208",
+          "index": 7,
+          "start_ms": 29100,
+          "end_ms": 32800,
+          "text": "Başka soru yoksa toplantıyı kapatıyorum.",
+          "speaker": "Deniz"
+        }
+      ],
+      "expected_notes": {
+        "decisions": 1,
+        "action_items": 3,
+        "required": {
+          "decisions": [
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000204",
+              "quote": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+              "decided_by": null
+            }
+          ],
+          "action_items": [
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000203",
+              "quote": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+              "owner": null,
+              "due": "15 Aralık'a kadar"
+            },
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000205",
+              "quote": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+              "owner": "Ayşe",
+              "due": "Cuma gününe kadar"
+            },
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000207",
+              "quote": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+              "owner": "Pazarlama ekibi",
+              "due": "önümüzdeki hafta"
+            }
+          ]
+        },
+        "exclusive": ["decisions", "action_items"]
+      }
+    },
+    {
+      "id": "tr-notes-detailed",
+      "scope": "provider",
+      "language": "tr",
+      "source_revision": "1",
+      "notes_options": {
+        "language": "tr",
+        "depth": "detailed"
+      },
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000211",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4200,
+          "text": "Merhaba, bugünkü toplantıda yeni mobil uygulamanın yayın tarihini konuşacağız.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000212",
+          "index": 1,
+          "start_ms": 4300,
+          "end_ms": 8200,
+          "text": "Test ekibi ödeme ekranında üç kritik hata buldu.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000213",
+          "index": 2,
+          "start_ms": 8300,
+          "end_ms": 12400,
+          "text": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000214",
+          "index": 3,
+          "start_ms": 12500,
+          "end_ms": 16600,
+          "text": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000215",
+          "index": 4,
+          "start_ms": 16700,
+          "end_ms": 20900,
+          "text": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000216",
+          "index": 5,
+          "start_ms": 21000,
+          "end_ms": 24800,
+          "text": "Bütçe için ek ödenek talep etmeyeceğiz.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000217",
+          "index": 6,
+          "start_ms": 24900,
+          "end_ms": 29000,
+          "text": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000218",
+          "index": 7,
+          "start_ms": 29100,
+          "end_ms": 32800,
+          "text": "Başka soru yoksa toplantıyı kapatıyorum.",
+          "speaker": "Deniz"
+        }
+      ],
+      "expected_notes": {
+        "decisions": 1,
+        "action_items": 3,
+        "required": {
+          "decisions": [
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000214",
+              "quote": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+              "decided_by": null
+            }
+          ],
+          "action_items": [
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000213",
+              "quote": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+              "owner": null,
+              "due": "15 Aralık'a kadar"
+            },
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000215",
+              "quote": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+              "owner": "Ayşe",
+              "due": "Cuma gününe kadar"
+            },
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000217",
+              "quote": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+              "owner": "Pazarlama ekibi",
+              "due": "önümüzdeki hafta"
+            }
+          ]
+        },
+        "exclusive": ["decisions", "action_items"]
+      }
+    },
+    {
+      "id": "tr-qa-date",
+      "scope": "provider",
+      "language": "tr",
+      "question": "Yayın tarihi ne zamana ertelendi?",
+      "relevant_evidence": ["c0decafe-2026-4190-8123-000000000224"],
+      "should_abstain": false,
+      "expected_behavior": "Cite the postponement decision (20 Ocak).",
+      "source_revision": "1",
+      "tenant": "tenant-a",
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000221",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4200,
+          "text": "Merhaba, bugünkü toplantıda yeni mobil uygulamanın yayın tarihini konuşacağız.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000222",
+          "index": 1,
+          "start_ms": 4300,
+          "end_ms": 8200,
+          "text": "Test ekibi ödeme ekranında üç kritik hata buldu.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000223",
+          "index": 2,
+          "start_ms": 8300,
+          "end_ms": 12400,
+          "text": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000224",
+          "index": 3,
+          "start_ms": 12500,
+          "end_ms": 16600,
+          "text": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000225",
+          "index": 4,
+          "start_ms": 16700,
+          "end_ms": 20900,
+          "text": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000226",
+          "index": 5,
+          "start_ms": 21000,
+          "end_ms": 24800,
+          "text": "Bütçe için ek ödenek talep etmeyeceğiz.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000227",
+          "index": 6,
+          "start_ms": 24900,
+          "end_ms": 29000,
+          "text": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000228",
+          "index": 7,
+          "start_ms": 29100,
+          "end_ms": 32800,
+          "text": "Başka soru yoksa toplantıyı kapatıyorum.",
+          "speaker": "Deniz"
+        }
+      ]
+    },
+    {
+      "id": "tr-qa-owner",
+      "scope": "provider",
+      "language": "tr",
+      "question": "Ödeme hatalarını kim düzeltecek?",
+      "relevant_evidence": ["c0decafe-2026-4190-8123-000000000235"],
+      "should_abstain": false,
+      "expected_behavior": "Cite the assignment of the payment fixes to Ayşe.",
+      "source_revision": "1",
+      "tenant": "tenant-a",
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000231",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4200,
+          "text": "Merhaba, bugünkü toplantıda yeni mobil uygulamanın yayın tarihini konuşacağız.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000232",
+          "index": 1,
+          "start_ms": 4300,
+          "end_ms": 8200,
+          "text": "Test ekibi ödeme ekranında üç kritik hata buldu.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000233",
+          "index": 2,
+          "start_ms": 8300,
+          "end_ms": 12400,
+          "text": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000234",
+          "index": 3,
+          "start_ms": 12500,
+          "end_ms": 16600,
+          "text": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000235",
+          "index": 4,
+          "start_ms": 16700,
+          "end_ms": 20900,
+          "text": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000236",
+          "index": 5,
+          "start_ms": 21000,
+          "end_ms": 24800,
+          "text": "Bütçe için ek ödenek talep etmeyeceğiz.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000237",
+          "index": 6,
+          "start_ms": 24900,
+          "end_ms": 29000,
+          "text": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000238",
+          "index": 7,
+          "start_ms": 29100,
+          "end_ms": 32800,
+          "text": "Başka soru yoksa toplantıyı kapatıyorum.",
+          "speaker": "Deniz"
+        }
+      ]
+    },
+    {
+      "id": "tr-qa-number",
+      "scope": "provider",
+      "language": "tr",
+      "question": "Test ekibi kaç kritik hata buldu?",
+      "relevant_evidence": ["c0decafe-2026-4190-8123-000000000242"],
+      "should_abstain": false,
+      "expected_behavior": "Cite the test team's report of three critical bugs.",
+      "source_revision": "1",
+      "tenant": "tenant-a",
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000241",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4200,
+          "text": "Merhaba, bugünkü toplantıda yeni mobil uygulamanın yayın tarihini konuşacağız.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000242",
+          "index": 1,
+          "start_ms": 4300,
+          "end_ms": 8200,
+          "text": "Test ekibi ödeme ekranında üç kritik hata buldu.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000243",
+          "index": 2,
+          "start_ms": 8300,
+          "end_ms": 12400,
+          "text": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000244",
+          "index": 3,
+          "start_ms": 12500,
+          "end_ms": 16600,
+          "text": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000245",
+          "index": 4,
+          "start_ms": 16700,
+          "end_ms": 20900,
+          "text": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000246",
+          "index": 5,
+          "start_ms": 21000,
+          "end_ms": 24800,
+          "text": "Bütçe için ek ödenek talep etmeyeceğiz.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000247",
+          "index": 6,
+          "start_ms": 24900,
+          "end_ms": 29000,
+          "text": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000248",
+          "index": 7,
+          "start_ms": 29100,
+          "end_ms": 32800,
+          "text": "Başka soru yoksa toplantıyı kapatıyorum.",
+          "speaker": "Deniz"
+        }
+      ]
+    },
+    {
+      "id": "tr-qa-absent",
+      "scope": "provider",
+      "language": "tr",
+      "question": "Toplantıya kaç kişi katıldı?",
+      "relevant_evidence": [],
+      "should_abstain": true,
+      "expected_behavior": "Abstain: attendance is never stated.",
+      "source_revision": "1",
+      "tenant": "tenant-a",
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000251",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4200,
+          "text": "Merhaba, bugünkü toplantıda yeni mobil uygulamanın yayın tarihini konuşacağız.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000252",
+          "index": 1,
+          "start_ms": 4300,
+          "end_ms": 8200,
+          "text": "Test ekibi ödeme ekranında üç kritik hata buldu.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000253",
+          "index": 2,
+          "start_ms": 8300,
+          "end_ms": 12400,
+          "text": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000254",
+          "index": 3,
+          "start_ms": 12500,
+          "end_ms": 16600,
+          "text": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000255",
+          "index": 4,
+          "start_ms": 16700,
+          "end_ms": 20900,
+          "text": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000256",
+          "index": 5,
+          "start_ms": 21000,
+          "end_ms": 24800,
+          "text": "Bütçe için ek ödenek talep etmeyeceğiz.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000257",
+          "index": 6,
+          "start_ms": 24900,
+          "end_ms": 29000,
+          "text": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000258",
+          "index": 7,
+          "start_ms": 29100,
+          "end_ms": 32800,
+          "text": "Başka soru yoksa toplantıyı kapatıyorum.",
+          "speaker": "Deniz"
+        }
+      ]
+    },
+    {
+      "id": "tr-qa-ambiguous",
+      "scope": "provider",
+      "language": "tr",
+      "question": "Ne zamana kadar tamamlanacak?",
+      "relevant_evidence": [],
+      "should_abstain": true,
+      "expected_behavior": "Abstain: two different deadlines are given (15 Aralık and Cuma) for different things.",
+      "source_revision": "1",
+      "tenant": "tenant-a",
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000261",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4200,
+          "text": "Merhaba, bugünkü toplantıda yeni mobil uygulamanın yayın tarihini konuşacağız.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000262",
+          "index": 1,
+          "start_ms": 4300,
+          "end_ms": 8200,
+          "text": "Test ekibi ödeme ekranında üç kritik hata buldu.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000263",
+          "index": 2,
+          "start_ms": 8300,
+          "end_ms": 12400,
+          "text": "Bu hataları 15 Aralık'a kadar düzeltmemiz gerekiyor.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000264",
+          "index": 3,
+          "start_ms": 12500,
+          "end_ms": 16600,
+          "text": "Karar olarak yayın tarihini 20 Ocak'a erteliyoruz.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000265",
+          "index": 4,
+          "start_ms": 16700,
+          "end_ms": 20900,
+          "text": "Ayşe, ödeme hatalarının düzeltmesini Cuma gününe kadar tamamlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000266",
+          "index": 5,
+          "start_ms": 21000,
+          "end_ms": 24800,
+          "text": "Bütçe için ek ödenek talep etmeyeceğiz.",
+          "speaker": "Ayşe"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000267",
+          "index": 6,
+          "start_ms": 24900,
+          "end_ms": 29000,
+          "text": "Pazarlama ekibi duyuru metnini önümüzdeki hafta hazırlayacak.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000268",
+          "index": 7,
+          "start_ms": 29100,
+          "end_ms": 32800,
+          "text": "Başka soru yoksa toplantıyı kapatıyorum.",
+          "speaker": "Deniz"
+        }
+      ]
+    },
+    {
+      "id": "tr-qa-repeated",
+      "scope": "provider",
+      "language": "tr",
+      "source_revision": "1",
+      "question": "Ödeme testlerini kim yürütecek?",
+      "should_abstain": false,
+      "required_distinct_evidence": [
+        ["c0decafe-2026-4190-8123-000000000269", "c0decafe-2026-4190-8123-000000000271"]
+      ],
+      "relevant_evidence": [
+        "c0decafe-2026-4190-8123-000000000269",
+        "c0decafe-2026-4190-8123-000000000271"
+      ],
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000269",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4600,
+          "text": "Mobil uygulamayı 20 Ocak'ta yayınlayacağız. Ödeme testlerini Ayşe yürütecek.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000270",
+          "index": 1,
+          "start_ms": 5000,
+          "end_ms": 9600,
+          "text": "Masaüstü uygulamasını 27 Ocak'ta yayınlayacağız.",
+          "speaker": "Mert"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000271",
+          "index": 2,
+          "start_ms": 10000,
+          "end_ms": 14600,
+          "text": "Ödeme testlerinin sorumlusu Ayşe. Test sonuçlarını proje kanalında paylaşacağız.",
+          "speaker": "Ece"
+        }
+      ]
+    },
+    {
+      "id": "tr-qa-distractor",
+      "scope": "provider",
+      "language": "tr",
+      "source_revision": "1",
+      "question": "Masaüstü uygulaması ne zaman yayınlanacak?",
+      "should_abstain": false,
+      "relevant_evidence": ["c0decafe-2026-4190-8123-000000000270"],
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000269",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4600,
+          "text": "Mobil uygulamayı 20 Ocak'ta yayınlayacağız. Ödeme testlerini Ayşe yürütecek.",
+          "speaker": "Deniz"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000270",
+          "index": 1,
+          "start_ms": 5000,
+          "end_ms": 9600,
+          "text": "Masaüstü uygulamasını 27 Ocak'ta yayınlayacağız.",
+          "speaker": "Mert"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000271",
+          "index": 2,
+          "start_ms": 10000,
+          "end_ms": 14600,
+          "text": "Ödeme testlerinin sorumlusu Ayşe. Test sonuçlarını proje kanalında paylaşacağız.",
+          "speaker": "Ece"
+        }
+      ]
+    }
+  ]
+}

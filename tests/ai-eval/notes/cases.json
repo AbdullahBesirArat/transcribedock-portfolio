@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "window_size": 100,
+  "cases": [
+    {
+      "id": "punctuation-tr",
+      "scope": "provider",
+      "language": "tr",
+      "source_revision": "1",
+      "notes_options": {
+        "language": "tr",
+        "depth": "short"
+      },
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000111",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4162,
+          "text": "İpek, “İSTANBUL-03” etiketini gördü.",
+          "speaker": null
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000112",
+          "index": 1,
+          "start_ms": 4173,
+          "end_ms": 8335,
+          "text": "Ölçüm 1.234,5 ms; hedef 900 ms.",
+          "speaker": null
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000113",
+          "index": 2,
+          "start_ms": 8346,
+          "end_ms": 12508,
+          "text": "Seri no: A/B–12.",
+          "speaker": "Deniz"
+        }
+      ],
+      "expected_notes": {
+        "decisions": 0,
+        "required": {
+          "key_points": [
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000111",
+              "quote": "İpek, “İSTANBUL-03” etiketini gördü."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "case-en",
+      "scope": "provider",
+      "language": "en",
+      "source_revision": "1",
+      "notes_options": {
+        "language": "en",
+        "depth": "detailed"
+      },
+      "segments": [
+        {
+          "id": "c0decafe-2026-4190-8123-000000000141",
+          "index": 0,
+          "start_ms": 0,
+          "end_ms": 4162,
+          "text": "eBay sent the webhook to iOS, not IOS.",
+          "speaker": null
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000142",
+          "index": 1,
+          "start_ms": 4173,
+          "end_ms": 8335,
+          "text": "DO NOT EDIT is the literal label on the blue switch.",
+          "speaker": null
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000143",
+          "index": 2,
+          "start_ms": 8346,
+          "end_ms": 12508,
+          "text": "McArthur verified ID xYz-004.",
+          "speaker": "Morgan"
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000144",
+          "index": 3,
+          "start_ms": 12519,
+          "end_ms": 16681,
+          "text": "Two events were missing.",
+          "speaker": null
+        },
+        {
+          "id": "c0decafe-2026-4190-8123-000000000145",
+          "index": 4,
+          "start_ms": 16692,
+          "end_ms": 20854,
+          "text": "Log the mismatch for tomorrow.",
+          "speaker": null
+        }
+      ],
+      "expected_notes": {
+        "decisions": 0,
+        "action_items": 1,
+        "required": {
+          "action_items": [
+            {
+              "segment_id": "c0decafe-2026-4190-8123-000000000145",
+              "quote": "Log the mismatch for tomorrow.",
+              "owner": null,
+              "due": null
+            }
+          ]
+        },
+        "exclusive": ["action_items"]
+      }
+    }
+  ]
+}

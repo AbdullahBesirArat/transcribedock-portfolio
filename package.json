@@ -1,0 +1,20 @@
+{
+  "name": "transcribedock-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curated, security-reviewed source subset of TranscribeDock (AI notes/chat worker, transcript core, Postgres migrations and tests).",
+  "workspaces": [
+    "packages/*",
+    "workers/*"
+  ],
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:postgres": "node scripts/native-postgres-test.mjs --isolated-local"
+  }
+}

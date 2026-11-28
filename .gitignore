@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.tmp/
+.env
+.env.*
+*.log
+*.pem
+*.key
+coverage/

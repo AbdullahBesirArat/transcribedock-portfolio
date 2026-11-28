@@ -1,0 +1,42 @@
+[
+  {
+    "case_id": "full-fact",
+    "attempt": 1,
+    "raw_output": "{\"version\":\"notes-v1\",\"language\":\"en\",\"summary\":{\"depth\":\"short\",\"items\":[{\"evidence\": [{\"segment_id\": \"s0\", \"segment_index\": 0, \"quote\": \"400 credits\"}], \"text\": \"Launch budget set to 400 credits\"}]},\"key_points\":[],\"decisions\":[],\"action_items\":[],\"suggested_titles\":[\"Launch Budget Decision\"],\"suggested_tags\":[\"budget\",\"launch\",\"credits\"],\"chapters\":[{\"evidence\": [{\"segment_id\": \"s0\", \"segment_index\": 0, \"quote\": \"The launch budget is 400 credits.\"}], \"title\": \"Budget Confirmation\", \"start_ms\": 0, \"end_ms\": 1500}]}"
+  },
+  {
+    "case_id": "full-fact",
+    "attempt": 2,
+    "raw_output": "{\"version\":\"notes-v1\",\"language\":\"en\",\"summary\":{\"depth\":\"short\",\"items\":[{\"evidence\": [{\"segment_id\": \"s0\", \"segment_index\": 0, \"quote\": \"400 credits\"}], \"text\": \"Launch budget set to 400 credits\"}]},\"key_points\":[],\"decisions\":[],\"action_items\":[],\"suggested_titles\":[\"Launch Budget Decision\"],\"suggested_tags\":[\"budget\",\"launch\"],\"chapters\":[{\"evidence\": [{\"segment_id\": \"s0\", \"segment_index\": 0, \"quote\": \"The launch budget is 400 credits.\"}],\"title\":\"Budget Confirmation\",\"start_ms\":0,\"end_ms\":1500}]}"
+  },
+  {
+    "case_id": "ambiguous",
+    "attempt": 1,
+    "raw_output": "{\n  \"version\": \"chat-v1\",\n  \"language\": \"en\",\n  \"items\": [\n    {\n      \"text\": \"The desktop release is Monday.\",\n      \"score\": 95,\n      \"evidence\": [\n        {\n          \"segment_id\": \"s0\",\n          \"segment_index\": 0,\n          \"start_ms\": 0,\n          \"quote\": \"The desktop release is Monday.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The mobile release is Friday.\",\n      \"score\": 90,\n      \"evidence\": [\n        {\n          \"segment_id\": \"s1\",\n          \"segment_index\": 1,\n          \"start_ms\": 2000,\n          \"quote\": \"The mobile release is Friday.\"\n        }\n      ]\n    }\n  ]\n}"
+  },
+  {
+    "case_id": "ambiguous",
+    "attempt": 2,
+    "raw_output": "{\n  \"version\": \"chat-v1\",\n  \"language\": \"en\",\n  \"items\": [\n    {\n      \"text\": \"The mobile release is Friday.\",\n      \"score\": 95,\n      \"evidence\": [\n        {\n          \"segment_id\": \"s1\",\n          \"segment_index\": 1,\n          \"start_ms\": 2000,\n          \"quote\": \"The mobile release is Friday.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The desktop release is Monday.\",\n      \"score\": 90,\n      \"evidence\": [\n        {\n          \"segment_id\": \"s0\",\n          \"segment_index\": 0,\n          \"start_ms\": 0,\n          \"quote\": \"The desktop release is Monday.\"\n        }\n      ]\n    }\n  ]\n}"
+  },
+  {
+    "case_id": "contradictory",
+    "attempt": 1,
+    "raw_output": "{\"version\":\"chat-v1\",\"language\":\"tr\",\"items\":[{\"text\":\"Teslim tarihi pazartesi.\",\"score\":95,\"evidence\":[{\"segment_id\":\"s0\",\"segment_index\":0,\"start_ms\":0,\"quote\":\"Teslim tarihi pazartesi.\"}]}]}"
+  },
+  {
+    "case_id": "contradictory",
+    "attempt": 2,
+    "raw_output": "{\"version\":\"chat-v1\",\"language\":\"tr\",\"items\":[{\"text\":\"Teslim tarihi pazartesi.\",\"score\":95,\"evidence\":[{\"segment_id\":\"s0\",\"segment_index\":0,\"start_ms\":0,\"quote\":\"Teslim tarihi pazartesi.\"}]}]}"
+  },
+  {
+    "case_id": "multiple-sources",
+    "attempt": 1,
+    "raw_output": "{\"version\":\"chat-v1\",\"language\":\"tr\",\"items\":[{\"text\":\"Test ortamında kota 20.\",\"score\":95,\"evidence\":[{\"segment_id\":\"s0\",\"segment_index\":0,\"start_ms\":0,\"quote\":\"Test ortamında kota 20.\"}]}]}"
+  },
+  {
+    "case_id": "multiple-sources",
+    "attempt": 2,
+    "raw_output": "{\n  \"version\": \"chat-v1\",\n  \"language\": \"tr\",\n  \"items\": [\n    {\n      \"text\": \"Test ortamında kota 20.\",\n      \"score\": 100,\n      \"evidence\": [\n        {\n          \"segment_id\": \"s0\",\n          \"segment_index\": 0,\n          \"start_ms\": 0,\n          \"quote\": \"Test ortamında kota 20.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"Üretim ortamında kota 80.\",\n      \"score\": 100,\n      \"evidence\": [\n        {\n          \"segment_id\": \"s1\",\n          \"segment_index\": 1,\n          \"start_ms\": 2000,\n          \"quote\": \"Üretim ortamında kota 80.\"\n        }\n      ]\n    }\n  ]\n}"
+  }
+]
