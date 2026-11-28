@@ -14,7 +14,11 @@ separate approval from the owner.
   license holder + MIT scope. Code, migrations and tests are unchanged since `6559bca`; later
   commits touch only docs/LICENSE. The final HEAD is the commit that adds this update (it cannot
   name its own SHA; read it with `git rev-parse HEAD`).
-- **`PUBLIC_CI = NOT_RUN`** — the GitHub Actions workflow has never run on GitHub.
+- **`PUBLIC_CI = NOT_RUN`** — no run exists on a public repository yet.
+- **`PRIVATE_CI = SUCCESS`** — private repo `AbdullahBesirArat/transcribedock-portfolio` (visibility PRIVATE)
+  created and pushed with owner approval; GitHub Actions run `46191952024` on commit `2ca161f`
+  (ubuntu-latest, Node 24: install, lint, typecheck, build, test) completed successfully in 37s.
+  The Postgres suite is not part of CI.
 - Earlier SHAs mentioned below (`df91dd3`, `74f96f3`, `a164d55`) were superseded by the rewrite.
 
 ## 2. Export verification
