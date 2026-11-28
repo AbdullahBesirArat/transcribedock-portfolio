@@ -53,8 +53,10 @@ with Gitleaks before commit — see [`docs/SECURITY.md`](docs/SECURITY.md).
 
 ## License
 
-[MIT](LICENSE), chosen by the owner for this portfolio subset. Third-party dependency licenses
-are summarised in [`docs/SECURITY.md`](docs/SECURITY.md).
+[MIT](LICENSE), © 2026 Abdullah Beşir Arat. The MIT license applies **only to the files in this
+public export**. It does not license the private TranscribeDock repository, the full product, its
+name or branding, or any code not present here. Third-party dependency licenses are summarised in
+[`docs/SECURITY.md`](docs/SECURITY.md).
 
 ## More
 

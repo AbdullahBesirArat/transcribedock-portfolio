@@ -25,5 +25,5 @@ MIT, ISC, BSD-2/3, Apache-2.0, BlueOak-1.0.0, 0BSD, plus `argparse` (Python-2.0)
 No GPL/AGPL found.
 
 ## Project license
-MIT (see `LICENSE`), chosen by the owner for this subset. The private source repository has no
-root LICENSE; the MIT grant applies only to the files in this repository.
+MIT (see `LICENSE`), © 2026 Abdullah Beşir Arat. The grant applies only to the files in this public
+export. The private source repository has no root LICENSE and is not licensed by this file.
