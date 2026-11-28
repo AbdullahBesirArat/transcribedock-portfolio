@@ -56,7 +56,8 @@ was tested on 15 with a compat shim, not on full Supabase (project targets 17).
 **BLOCKED** — there is no UI in the subset and the private app was not run. See `docs/DEMO.md`.
 
 ## 8. Conditions before publishing (owner decisions)
-1. **Choose a LICENSE** (or publish "all rights reserved" knowingly).
+1. **License:** RESOLVED — owner chose MIT; `LICENSE` added in a later commit, holder "AbdullahBesirArat"
+   (confirm the holder name you want). The grant covers only this repo's files.
 2. **Git identity:** commits use a placeholder (`TranscribeDock Portfolio <portfolio@users.noreply.github.com>`)
    so the owner's personal email is not exposed; re-author if you want your own name.
 3. Package name `@transcript-ai/ai-worker` and some comments reference the private project; rename if undesired.

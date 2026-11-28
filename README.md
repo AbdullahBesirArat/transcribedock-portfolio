@@ -53,9 +53,8 @@ with Gitleaks before commit — see [`docs/SECURITY.md`](docs/SECURITY.md).
 
 ## License
 
-**No license has been chosen.** The source project has no root `LICENSE`, so all rights are
-reserved by the author until one is added deliberately. Third-party dependency licenses are
-summarised in [`docs/SECURITY.md`](docs/SECURITY.md).
+[MIT](LICENSE), chosen by the owner for this portfolio subset. Third-party dependency licenses
+are summarised in [`docs/SECURITY.md`](docs/SECURITY.md).
 
 ## More
 
