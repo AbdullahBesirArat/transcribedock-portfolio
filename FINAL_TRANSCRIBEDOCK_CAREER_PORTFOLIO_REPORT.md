@@ -7,8 +7,15 @@ separate approval from the owner.
 ## 1. Snapshot
 - Source: private `transcript-ai`, branch `prod-readiness-2026-11-24`, HEAD `a8becc5` (read-only; no writes).
 - Portfolio: `C:\Users\Arat\Desktop\transcribedock-portfolio`, branch `main`.
-- Tested/committed tree: commit **`df91dd3`** (157 files, one commit, no source history copied).
-  This report is added in a following commit; it does not change tested code.
+- **Tested source SHA (private repo): `a8becc5`.**
+- Portfolio history was rewritten locally before any push (authorship set to the owner; noreply
+  address taken from the authenticated GitHub API, id 213845345). Current commits:
+  `6559bca` initial export (157 files) → `3917575` report → `9861988` MIT license → `b6a6bfb`
+  license holder + MIT scope. Code, migrations and tests are unchanged since `6559bca`; later
+  commits touch only docs/LICENSE. The final HEAD is the commit that adds this update (it cannot
+  name its own SHA; read it with `git rev-parse HEAD`).
+- **`PUBLIC_CI = NOT_RUN`** — the GitHub Actions workflow has never run on GitHub.
+- Earlier SHAs mentioned below (`df91dd3`, `74f96f3`, `a164d55`) were superseded by the rewrite.
 
 ## 2. Export verification
 - 127 exported source files: all byte-identical to source. 110 at the same path; 17 `transcript-core`
@@ -38,6 +45,11 @@ First Postgres run exposed the missing `supabase/config.toml` (exit 1 after 208 
 never touches an existing database. Log: `.tmp/pg-run.log` (untracked). The CI workflow was **not** run
 (no GitHub); it mirrors the local commands. Counts apply to this subset only.
 
+**Re-verification after the history rewrite (HEAD `b6a6bfb`):** lint, typecheck, build, test all exit 0;
+transcript-core 211 and ai-worker 454 passed. The Postgres suite was not re-run: no code, migration or
+test file changed since its green run on `6559bca`'s tree.
+`gitleaks git` (all 4 commits) and `gitleaks dir`: no leaks.
+
 ## 5. Security / licence audit of the export
 - `gitleaks dir` (tree incl. node_modules): 0 leaks. `gitleaks git` on `df91dd3`: 0 leaks.
 - Pattern grep (private keys, JWT/`sk-` tokens, supabase.co URLs, Windows user paths, personal names/emails):
@@ -56,12 +68,11 @@ was tested on 15 with a compat shim, not on full Supabase (project targets 17).
 **BLOCKED** — there is no UI in the subset and the private app was not run. See `docs/DEMO.md`.
 
 ## 8. Conditions before publishing (owner decisions)
-1. **License:** RESOLVED — owner chose MIT; `LICENSE` added in a later commit, holder "AbdullahBesirArat"
-   (confirm the holder name you want). The grant covers only this repo's files.
-2. **Git identity:** commits use a placeholder (`TranscribeDock Portfolio <portfolio@users.noreply.github.com>`)
-   so the owner's personal email is not exposed; re-author if you want your own name.
-3. Package name `@transcript-ai/ai-worker` and some comments reference the private project; rename if undesired.
-4. Optionally run CI once on a private GitHub repo first.
+1. **License:** RESOLVED — MIT, © 2026 Abdullah Beşir Arat; stated in README, SECURITY.md and LICENSE
+   context to cover only this public export.
+2. **Git identity:** RESOLVED — all commits authored/committed as Abdullah Beşir Arat with the GitHub noreply address.
+3. Package name `@transcript-ai/ai-worker` deliberately kept (owner decision); some comments reference the private project.
+4. Run CI on GitHub (`PUBLIC_CI = NOT_RUN`).
 5. Review the 11 source findings before the private repo itself is ever shared.
 
 ## 9. Limits of this session
