@@ -1,0 +1,70 @@
+# TranscribeDock — Career Portfolio Final Report
+
+**Decision: `PORTFOLIO_READY = READY_FOR_PUBLICATION_APPROVAL` — with the conditions in section 8.**
+Nothing was published: no GitHub repo, no push, no visibility change. Public release needs a
+separate approval from the owner.
+
+## 1. Snapshot
+- Source: private `transcript-ai`, branch `prod-readiness-2026-11-24`, HEAD `a8becc5` (read-only; no writes).
+- Portfolio: `C:\Users\Arat\Desktop\transcribedock-portfolio`, branch `main`.
+- Tested/committed tree: commit **`df91dd3`** (157 files, one commit, no source history copied).
+  This report is added in a following commit; it does not change tested code.
+
+## 2. Export verification
+- 127 exported source files: all byte-identical to source. 110 at the same path; 17 `transcript-core`
+  files match `apps/web/src/lib/transcripts/*` (+ `apps/web/src/test/subtitle-parsers.ts`).
+- Missing dependencies found and fixed (copied byte-for-byte via Codex CLI, SHA-256 verified):
+  13 synthetic `tests/ai-eval/**` fixtures (needed by `local-provider.test.ts`) and
+  `supabase/config.toml` (needed by `catalog-invariants.mjs`). `bm25.mts` intentionally left out.
+- New files written for standalone use: root/`transcript-core` `package.json`, tsconfig, vitest and
+  eslint configs, `.gitignore`, CI workflow, docs, lockfile.
+
+## 3. Gitleaks triage (source history, 387 commits, v8.30.1, re-run: 11 findings)
+All 11 are in files **not in the export**: `docs/plans/s12-speaker-diarization.md`,
+`billing/paddle-client.test.ts` (2), `billing/environment.test.ts` (2), `transcription-worker/.../media-tls.ts`
+(private-key rule), `.../apify/test-harness.ts`, `lib/logger.test.ts` (4). Disposition: **excluded from
+export**; no replacement needed. I did *not* individually prove them synthetic; the owner should
+review them before the private repo is ever made public (the TLS fixture matched the private-key rule).
+
+## 4. Test evidence (tree before commit `df91dd3`; Node 24.13.0, Windows 11)
+| Check | Exit | Result |
+| --- | --- | --- |
+| `npm ci --ignore-scripts` | 0 | 155 packages |
+| lint / typecheck / build | 0 / 0 / 0 | clean |
+| transcript-core tests | 0 | 211 passed, 7 files |
+| ai-worker tests | 0 | 454 passed, 13 files |
+| `npm run test:postgres` (PostgreSQL 15, disposable loopback cluster in `.tmp/`) | 0 | 229 numbered checks passed, 0 failed |
+First Postgres run exposed the missing `supabase/config.toml` (exit 1 after 208 passes); fixed and re-run clean. The runner
+never touches an existing database. Log: `.tmp/pg-run.log` (untracked). The CI workflow was **not** run
+(no GitHub); it mirrors the local commands. Counts apply to this subset only.
+
+## 5. Security / licence audit of the export
+- `gitleaks dir` (tree incl. node_modules): 0 leaks. `gitleaks git` on `df91dd3`: 0 leaks.
+- Pattern grep (private keys, JWT/`sk-` tokens, supabase.co URLs, Windows user paths, personal names/emails):
+  only `hello@transcribedock.com` in a `cues.test.ts` test string and `admin@email.com` in commented
+  config templates — placeholders.
+- Fixtures are synthetic (no emails/URLs/tokens found).
+- **Licence:** source has no root LICENSE; none added. Dependencies: MIT/ISC/BSD/Apache-2.0/BlueOak/0BSD,
+  `argparse` Python-2.0, `lightningcss` MPL-2.0 (dev-only transitive, unmodified). No GPL/AGPL.
+
+## 6. Honest scope
+Subset only: AI worker, transcript core, 62 migrations, Postgres tests. No web UI, media worker,
+billing code, or deployment config. Tests use fakes/fixtures, so no live-model quality claim. Postgres
+was tested on 15 with a compat shim, not on full Supabase (project targets 17).
+
+## 7. Screenshots / demo
+**BLOCKED** — there is no UI in the subset and the private app was not run. See `docs/DEMO.md`.
+
+## 8. Conditions before publishing (owner decisions)
+1. **Choose a LICENSE** (or publish "all rights reserved" knowingly).
+2. **Git identity:** commits use a placeholder (`TranscribeDock Portfolio <portfolio@users.noreply.github.com>`)
+   so the owner's personal email is not exposed; re-author if you want your own name.
+3. Package name `@transcript-ai/ai-worker` and some comments reference the private project; rename if undesired.
+4. Optionally run CI once on a private GitHub repo first.
+5. Review the 11 source findings before the private repo itself is ever shared.
+
+## 9. Limits of this session
+Writes to the portfolio folder were first blocked by the project write hook (session was rooted in the source repo);
+I did not edit or bypass it. The two fixture copies were delegated to Codex CLI; after the session folder moved,
+everything else was written directly. Codex's copies were hash-verified against source. CV PDFs and the six
+protected source files were not touched. CV/LinkedIn text (TR/EN): `docs/CV_LINKEDIN.md`.
