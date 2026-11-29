@@ -1,8 +1,9 @@
 # TranscribeDock — Career Portfolio Final Report
 
 **Decision: `PORTFOLIO_READY = READY_FOR_PUBLICATION_APPROVAL` — with the conditions in section 8.**
-Nothing was published: no GitHub repo, no push, no visibility change. Public release needs a
-separate approval from the owner.
+A private GitHub repository exists and `main` (`93d821b`) was pushed to it with owner approval. The
+repository is still PRIVATE; no visibility change was made. Public release needs a separate approval
+from the owner.
 
 ## 0. Final status flags (closeout re-verification, 2026-11-29, from HEAD `227ccfc` + closeout commit)
 ```
@@ -37,10 +38,13 @@ SECURITY.md documents CI hygiene and PG 15 vs 17. Fixture/e-mail/endpoint grep r
   commits touch only docs/LICENSE. The final HEAD is the commit that adds this update (it cannot
   name its own SHA; read it with `git rev-parse HEAD`).
 - **`PUBLIC_CI = NOT_RUN`** — no run exists on a public repository yet.
-- **`PRIVATE_CI = SUCCESS`** — private repo `AbdullahBesirArat/transcribedock-portfolio` (visibility PRIVATE)
-  created and pushed with owner approval; GitHub Actions run `46191952024` on commit `2ca161f`
-  (ubuntu-latest, Node 24: install, lint, typecheck, build, test) completed successfully in 37s.
-  The Postgres suite is not part of CI.
+- **`PRIVATE_CI = PASS` (run `46260500261`)** — private repo `AbdullahBesirArat/transcribedock-portfolio` (visibility PRIVATE)
+  created and pushed with owner approval; GitHub Actions run `46260500261`
+  (https://github.com/AbdullahBesirArat/transcribedock-portfolio/actions/runs/46260500261) on commit
+  `93d821b57916e9227734bd467bb2e1b5fdab8dc7` (ubuntu-latest, Node 24: install, lint, typecheck, build,
+  test, `npm audit --audit-level=high`) completed successfully. The real PostgreSQL suite did NOT run in
+  GitHub CI; it passed locally (229 checks, PostgreSQL 15). An earlier run `46191952024` on `2ca161f`
+  is superseded.
 - Earlier SHAs mentioned below (`df91dd3`, `74f96f3`, `a164d55`) were superseded by the rewrite.
 
 ## 2. Export verification
