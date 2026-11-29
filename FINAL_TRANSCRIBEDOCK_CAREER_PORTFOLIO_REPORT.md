@@ -4,6 +4,28 @@
 Nothing was published: no GitHub repo, no push, no visibility change. Public release needs a
 separate approval from the owner.
 
+## 0. Final status flags (closeout re-verification, 2026-11-29, from HEAD `227ccfc` + closeout commit)
+```
+SOURCE_REPOSITORY_PRESERVED = YES   (transcript-ai HEAD still a8becc5; this session made no writes there.
+                                     Note: the source working tree has pre-existing uncommitted edits to
+                                     PHASES.md and README.md that are not from this closeout.)
+PORTFOLIO_HISTORY_CLEAN     = YES   (6 commits + closeout, all authored/committed by Abdullah Beşir Arat,
+                                     GitHub noreply; none of the 11 source findings' files are in the tree)
+SECRET_SCAN                 = PASS  (gitleaks dir: 0, incl. node_modules; gitleaks git, 6 commits: 0;
+                                     no .env/log/media/key files tracked)
+LICENSE_REVIEW              = PASS  (MIT (c) 2026 Abdullah Beşir Arat, scope limited to this export;
+                                     argparse Python-2.0 and lightningcss MPL-2.0 documented in SECURITY.md)
+LOCAL_BUILD_TESTS           = PASS  (lint, typecheck, build, test exit 0; core 211, ai-worker 454;
+                                     npm audit: 0 vulnerabilities; Postgres 229 checks from earlier run,
+                                     not re-run: no SQL/test change)
+PUBLIC_CI                   = NOT_RUN
+SCREENSHOTS                 = BLOCKED   (no UI in subset)
+READY_FOR_PUBLICATION_APPROVAL = YES    (owner decisions in section 8 remain)
+```
+Closeout changes: README retitled and given highlights plus a test-methodology/limits section (no model
+quality claim, no live-Qwen or live-Supabase claim); CI gained `npm audit --audit-level=high`;
+SECURITY.md documents CI hygiene and PG 15 vs 17. Fixture/e-mail/endpoint grep re-check: no new findings.
+
 ## 1. Snapshot
 - Source: private `transcript-ai`, branch `prod-readiness-2026-11-24`, HEAD `a8becc5` (read-only; no writes).
 - Portfolio: `C:\Users\Arat\Desktop\transcribedock-portfolio`, branch `main`.

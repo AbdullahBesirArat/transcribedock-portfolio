@@ -27,3 +27,8 @@ No GPL/AGPL found.
 ## Project license
 MIT (see `LICENSE`), © 2026 Abdullah Beşir Arat. The grant applies only to the files in this public
 export. The private source repository has no root LICENSE and is not licensed by this file.
+
+**CI hygiene.** The workflow uses read-only `contents: read` token permissions, needs no secrets,
+contacts no external service or database, and ends with `npm audit --audit-level=high` (0
+vulnerabilities locally). The PostgreSQL suite targets local PostgreSQL 15 and is not run in CI;
+the source project targets PostgreSQL 17.

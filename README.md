@@ -1,7 +1,7 @@
-# TranscribeDock — Engineering Portfolio Subset
+# TranscribeDock — Secure AI Transcription Engineering Portfolio
 
 > **Scope notice.** This repository is **not** the full TranscribeDock SaaS. It is a curated,
-> security-reviewed **source subset** of a private engineering repository, published to show
+> security-reviewed **source subset** of a private engineering repository, prepared to show
 > real code, tests and database design. There is no runnable web app, no ingest/transcription
 > worker and no deployment configuration here. See [`docs/SCOPE.md`](docs/SCOPE.md).
 
@@ -17,6 +17,31 @@ transcribes it, and timestamped segments are edited, searched, summarised and ex
 | `supabase/migrations` | 62 PostgreSQL migrations (RLS, RPCs, job leases, provider gate, billing, AI platform, sharing, teams, developer API). |
 | `tests/native-postgres`, `scripts/native-postgres-test.mjs` | Real-PostgreSQL security/behaviour tests run against a throw-away local cluster. |
 | `tests/ai-eval` | Synthetic evaluation fixtures used by the AI worker tests. |
+
+## Engineering highlights
+
+- **Source-grounded AI responses.** AI Notes and Chat only use the supplied transcript window as
+  evidence; every factual item must cite segment IDs, indices, `start_ms` and a short quote.
+  Transcript text, questions and conversation context are treated as untrusted data, not instructions.
+- **Citation validation.** `validateChat`/`reconcileChat` and `quote-snap.ts` check provider output
+  against the real segments and snap quotes back to verbatim spans; `notes-fidelity.ts` and
+  `notes-quality.ts` validate generated notes.
+- **Missing evidence / abstention.** The chat contract instructs the model to return `items: []`
+  when evidence is insufficient, and the worker models missing-evidence results explicitly.
+- **Multi-tenant security in SQL.** Row-level security, explicit grants and RPC checks are the source
+  of truth; the PostgreSQL suite asserts `anon`/`authenticated` are denied on private tables.
+- **Queue as contract.** Workers claim jobs via Postgres RPCs with leases and retry state; a
+  concurrency test shows exactly one of two racing connections wins a claim.
+
+## Test methodology and limits
+
+Unit tests use synthetic fixtures and fake providers, so they verify validation, grounding and
+contract logic, **not model quality**. No real OpenAI or local (e.g. Qwen) model was run against this
+export, and no model-accuracy figures are claimed. The SQL migrations were exercised only on a
+disposable local PostgreSQL 15 cluster, never on a live Supabase/production database. There are no
+screenshots because this subset has no UI. CI is configured but has not run on a public repository
+(a private-repository run succeeded; see the closeout report). The PostgreSQL suite is local-only
+and is not part of CI.
 
 ## Verified results
 
